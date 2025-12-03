@@ -1,0 +1,27 @@
+body  {
+  background-color: black;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.img-container {
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.gallery img {
+    width: 100%;       
+    height: 100%;      
+    object-fit: cover;
+    display: grid;
+    transition: transform 1s ease;
+}
+
+.img-container:hover img {
+    transform: scale(1.1);
+    cursor: pointer;
+}

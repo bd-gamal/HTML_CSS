@@ -1,0 +1,88 @@
+.navbar {
+    background-color: #333;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.menu-btn,
+.menu-icon {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    .menu-icon {
+        display: block;
+        cursor: pointer;
+        font-size: 1.5rem;
+    }
+
+    .nav-icon {
+        background: white;
+        display: block;
+        height: 2px;
+        width: 18px;
+        position: relative;
+    }
+
+    .nav-icon::before,
+    .nav-icon::after {
+        background: white;
+        content: '';
+        display: block;
+        height: 100%;
+        width: 100%;
+        position: absolute;
+        transition: all 0.2s ease-out;
+    }
+
+    .nav-icon::before {
+        top: 5px;
+    }
+
+    .nav-icon::after {
+        top: -5px;
+    }
+
+    .menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        background-color: #444;
+        text-align: center;
+    }
+
+    .menu li {
+        padding: 15px 0;
+        border-bottom: 1px solid #555;
+    }
+
+    .menu-btn:checked~.menu {
+        display: flex;
+    }
+}

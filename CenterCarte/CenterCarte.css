@@ -1,0 +1,44 @@
+body {
+    height: 100vh;
+    margin: 0;
+    justify-content: center;
+    align-items: center;
+    background: #f0f0f0;
+}
+
+.containerCarte {
+    display: flex;
+    justify-content: center;
+}
+
+.carte {
+    background: aquamarine;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.carte button {
+    margin-top: 15px;
+    padding: 8px 15px;
+    background: gray;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.containerCarteProfil {
+    display: flex;
+    justify-content: center;
+}
+
+
+.carteProfil {
+    color: #f0f0f0;
+    width: 300px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    background: olive;
+}
